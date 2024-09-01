@@ -1,0 +1,19 @@
+# MATLAB
+*.asv
+*.m~
+*.mlx.autosave
+slprj/
+codegen/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results
+results/*.png
+results/*.csv
+results/*.pdf
+
+# MATLAB temporary
+*.fig
+*.mat
